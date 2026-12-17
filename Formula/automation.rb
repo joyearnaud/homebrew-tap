@@ -5,21 +5,21 @@
 class Automation < Formula
   desc "Schedules agent prompts and shell commands on macOS through launchd"
   homepage "https://github.com/joyearnaud/automations"
-  version "0.1.9"
+  version "0.2.0"
   license "Apache-2.0"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/joyearnaud/automations/releases/download/v0.1.9/automation_0.1.9_darwin_amd64.tar.gz"
-    sha256 "c0db73a7f099989224c356482b20480134e4f7d4e250d779450524606ed5065e"
+    url "https://github.com/joyearnaud/automations/releases/download/v0.2.0/automation_0.2.0_darwin_amd64.tar.gz"
+    sha256 "90914ada0fc6c7215cfacfd47a708a7b10f9be3f0123fc4da07dc13fdb3a424b"
 
     define_method(:install) do
       bin.install "automation"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/joyearnaud/automations/releases/download/v0.1.9/automation_0.1.9_darwin_arm64.tar.gz"
-    sha256 "783e0faeac95fa7521b0f0aed992f05b4828aa2d90ac43bdf52f9ead7835bc8a"
+    url "https://github.com/joyearnaud/automations/releases/download/v0.2.0/automation_0.2.0_darwin_arm64.tar.gz"
+    sha256 "23b54d3b0730cda3191c180e0fe1af01b618054f7a22a458cf0355151205ce88"
 
     define_method(:install) do
       bin.install "automation"
