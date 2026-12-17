@@ -18,4 +18,4 @@ brew trust --formula joyearnaud/tap/automation
 brew install automation
 ```
 
-Update with `brew upgrade automation`. The `automation` binary is built from the tagged release by GoReleaser in [joyearnaud/automations](https://github.com/joyearnaud/automations); the `Formula/automation.rb` file in this repository is written by that release workflow — open issues and pull requests upstream.
+It updates with the usual `brew upgrade`. The `automation` binary is built from the tagged release by GoReleaser in [joyearnaud/automations](https://github.com/joyearnaud/automations); the `Formula/automation.rb` file in this repository is written by that release workflow — open issues and pull requests upstream.
